@@ -1,1 +1,1 @@
-# data_exploration
+# EDA
